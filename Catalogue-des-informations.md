@@ -1,4 +1,6 @@
-# Femmes archéologues 
+# Objets (avec propriétés)
+
+## Femme archéologue 
 
 * nom
 * date de naissance
@@ -11,7 +13,7 @@
 * collaboration
 * distinction
 
-# Fouille archéologique
+## Fouille archéologique
 
 * lieu 
 * année
@@ -19,15 +21,17 @@
 * type de fouilles
 * fouilleurs/fouilleuses
 
-# Organisation
+## Organisation
 
 * nom
 * type
 * siège
 * fondation
 
-# Publication
+## Publication
 
 * référence bibliographique
 * année de publication
 * lieu de publication
+
+# Relations entre objets
