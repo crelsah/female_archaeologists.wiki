@@ -1,6 +1,6 @@
 # Les femmes archéologues
 
-Notre projet à pour objectif de mettre en lumière l'éventuelle présence d'une corrélation entre une ou plusieurs caractéristiques des femmes archéologues (ex. date de naissance, formation, milieu social) et la présence de ces dernières dans la liste des "femmes archéologues remarquables". En d'autres termes, nous tenterons de vérifier s'il peut exister un lien plus ou moins fort entre l'une de ces caractéristiques et la probabilité de figurer dans ladite liste.
+Mon projet à pour objectif de mettre en lumière l'éventuelle présence d'une corrélation entre une ou plusieurs caractéristiques des femmes archéologues (ex. date de naissance, formation, milieu social) et la présence de ces dernières dans la liste des "femmes archéologues remarquables". En d'autres termes, je tenterai de vérifier s'il peut exister un lien plus ou moins fort entre l'une de ces caractéristiques et la probabilité de figurer dans ladite liste.
 
 
 ## Problématique
