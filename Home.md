@@ -5,7 +5,7 @@ Mon projet à pour objectif de mettre en lumière l'éventuelle présence d'une 
 
 ## Problématique
 
-Il s'agira d'identifier les caractéristiques utiles des populations qui nous intéressent - en l'occurrence, les archéologues femmes (au nombre de 308 sur Wikipédia) et les femmes archéologues dites remarquables (21 sur Wikipédia ?), puis d'entrer les données de ces variables pour une partie de ces individus, et enfin comparer ces données via une analyse statistique pour valider ou non la présence d'un lien de "corrélation". 
+Il s'agira d'identifier les caractéristiques utiles des populations qui nous intéressent - en l'occurrence, les archéologues femmes (au nombre de 308 sur Wikipédia) et les femmes archéologues dites remarquables (21 sur Wikipédia), puis d'entrer les données de ces variables pour une partie de ces individus, et enfin comparer ces données via une analyse statistique pour valider ou non la présence d'un lien de "corrélation". 
 
 ## Liens vers les pages Wikipédia
 
