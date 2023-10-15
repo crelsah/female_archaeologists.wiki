@@ -1,6 +1,6 @@
 # Objets (avec propriétés)
 
-## Femme archéologue 
+## Personne
 
 * nom
 * date de naissance
