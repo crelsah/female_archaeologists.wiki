@@ -19,7 +19,7 @@
 * année
 * période
 * type de fouilles
-* fouilleurs/fouilleuses
+* directeur/directrice de fouille
 
 ## Organisation
 
@@ -35,3 +35,8 @@
 * lieu de publication
 
 # Relations entre objets
+
+* une personne est liée à un lieu (ex. naissance, études, fouille)
+* une personne est membre d'une organisation 
+* une publication a pour auteur une personne
+* une personne est liée à une autre personne (ex. assistanat, membre d'une même organisation, même fouille) 
