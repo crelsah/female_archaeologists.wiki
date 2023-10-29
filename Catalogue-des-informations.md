@@ -1,6 +1,7 @@
 # Objets (avec propriétés)
 
 ## Personne
+Les individus dont l'étude s'intéresse, en l'occurrence les femmes archéologues
 
 * nom
 * date de naissance
@@ -14,14 +15,16 @@
 * distinction
 
 ## Fouille archéologique
+Campagne de recherche de vestiges archéologiques sur le terrain 
 
 * lieu 
 * année
 * période
-* type de fouilles
-* directeur/directrice de fouille
+* type 
+* directeur/directrice 
 
 ## Organisation
+Écoles, associations et/ou sociétés fréquentées par les individus (femmes archéologues)
 
 * nom
 * type
@@ -29,6 +32,7 @@
 * fondation
 
 ## Publication
+Livres ou articles écrits par les individus (femmes archéologues) 
 
 * référence bibliographique
 * année de publication
