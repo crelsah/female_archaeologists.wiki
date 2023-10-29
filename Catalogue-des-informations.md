@@ -32,7 +32,7 @@ Campagne de recherche de vestiges archéologiques sur le terrain
 * fondation
 
 ## Publication
-Livres ou articles écrits par les individus (femmes archéologues) 
+Livres, articles, ouvrages écrits par les individus (femmes archéologues) 
 
 * référence bibliographique
 * année de publication
