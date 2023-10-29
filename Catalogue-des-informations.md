@@ -47,4 +47,4 @@ Livres, articles, ouvrages écrits par les individus (femmes archéologues)
 * une personne est membre d'une organisation 
 
 ## Relations sociales
-* une personne est liée à une autre personne (ex. assistanat, membre d'une même organisation, même fouille) 
+* une personne est liée à une autre personne (ex. assistanat, membre d'une même organisation, même campagne de fouille) 
