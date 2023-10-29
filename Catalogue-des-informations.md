@@ -40,7 +40,11 @@ Livres, articles, ouvrages écrits par les individus (femmes archéologues)
 
 # Relations entre objets
 
+## Relations spatio-temporelles
+
 * une personne est liée à un lieu (ex. naissance, études, fouille)
-* une personne est membre d'une organisation 
 * une publication a pour auteur une personne
+* une personne est membre d'une organisation 
+
+## Relations sociales
 * une personne est liée à une autre personne (ex. assistanat, membre d'une même organisation, même fouille) 
