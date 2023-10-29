@@ -1,7 +1,7 @@
 # Objets (avec propriétés)
 
 ## Personne
-Les individus dont l'étude s'intéresse, en l'occurrence les femmes archéologues
+Individus dont l'étude s'intéresse, en l'occurrence les femmes archéologues
 
 * nom
 * date de naissance
